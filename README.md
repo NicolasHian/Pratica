@@ -1,1 +1,2 @@
 # Pratica
+Praticando if else 
